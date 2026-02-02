@@ -1,22 +1,22 @@
 .arena {
-  /* 🦊 Active flexbox sur l'arena. */
-  /* Ajoute un espace régulier entre les items. */
+  display: flex;
+  gap: 10px;
 }
 
 .item--one {
-  /* 🦊 Donne un ordre pour placer 1 en troisième position. */
+  order: 3;
 }
 
 .item--two {
-  /* 🦊 Donne un ordre pour placer 2 en première position. */
+  order: 1;
 }
 
 .item--three {
-  /* 🦊 Donne un ordre pour placer 3 en deuxième position. */
+  order: 2;
 }
 
 .item--four {
-  /* 🦊 Donne un ordre pour placer 4 en dernière position. */
+  order: 4;
 }
 
 /* 🟢 Auto-évaluation */

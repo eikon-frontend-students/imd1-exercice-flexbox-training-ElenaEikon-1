@@ -1,7 +1,10 @@
 .arena {
-  /* 🦊 Active Flexbox sur l'arena. */
-  /* Répartis les items sur toute la largeur. */
-  /* Aligne-les verticalement au centre. */
+  display: flex;
+  justify-content: space-between;
+  flex-direction: column;
+}
+
+div {
 }
 
 /* 🟢 Auto-évaluation */
